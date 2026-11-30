@@ -3,7 +3,7 @@
     "description": "sɪᴍᴘʟᴇ ʙᴏᴛ ᴛᴏ ʙᴀɴ ᴀʟʟ ᴛʜᴇ ᴍᴇᴍʙᴇʀs ғʀᴏᴍ ᴛʜᴇ ᴡʜᴏʟᴇ ᴄʜᴀᴛs",
     "logo": "https://files.catbox.moe/bem47n.jpg",
     "keywords": ["TEAM-XQUEEN", "ʙᴀɴ-ᴀʟʟ"],
-    "repository": "https://github.com/ASIFXQUEEN/QXQUEENTGBANALL",
+    "repository": "https://github.com/BABULXMUSIC905/XQUEEN-TGBANALL-BOT",
     "stack": "container",
     "env": {
         "BOT_TOKEN": {
